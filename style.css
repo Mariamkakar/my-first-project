@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #a9bfde;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  width: 600px;
+}
+
+.header {
+  background: linear-gradient(to right, #233bc2, #405bd3);
+  color: white;
+  padding: 20px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.menu {
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.header h1 {
+  margin: 0;
+  flex: 1;
+  text-align: center;
+  font-size: 32px;
+}
+
+.todo-box {
+  background: white;
+  margin-top: 40px;
+  padding: 40px;
+  border-radius: 5px;
+  box-shadow: 0 5px 20px rgba(10, 10, 10, 0.08);
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+  font-size: 28px;
+  color: #777;
+}
+
+.task input[type="radio"] {
+  width: 22px;
+  height: 22px;
+  accent-color: #4f60e2;
+}
+
+.completed span {
+  text-decoration: line-through;
+  color: #525fa2;
+}
+
+.delete-btn {
+  margin-left: auto;
+  border: none;
+  background: transparent;
+  font-size: 24px;
+  cursor: pointer;
+  color: #4964c4;
+}
+
+.add-task {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.add-task button {
+  background: linear-gradient(to right, #3160df, #2347c0);
+  color: white;
+  border: none;
+  padding: 18px 40px;
+  border-radius: 40px;
+  font-size: 24px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(80, 98, 233, 0.4);
+}
+
+.add-task button:hover {
+  opacity: 0.9;
+}

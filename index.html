@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website Todo</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Top Bar -->
+      <div class="header">
+        <div class="menu">&#9776;</div>
+        <h1>Website todo</h1>
+      </div>
+
+      <!-- Todo Box -->
+      <div class="todo-box">
+        <div class="task">
+          <input type="radio" name="task" />
+          <span>Styleguide creation</span>
+        </div>
+
+        <div class="task completed">
+          <input type="radio" checked />
+          <span>Send wireframes</span>
+          <button class="delete-btn">🗑</button>
+        </div>
+
+        <div class="task">
+          <input type="radio" name="task" />
+          <span>Readability About page</span>
+        </div>
+
+        <div class="task">
+          <input type="radio" name="task" />
+          <span>Check color contrast</span>
+        </div>
+
+        <!-- Add Task -->
+        <div class="add-task">
+          <button id="newTaskBtn">+ New task</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
